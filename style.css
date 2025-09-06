@@ -1,0 +1,73 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      position: relative;
+      width: 700px;
+      height: 600px;
+      margin: 50px;
+    }
+
+    .card {
+      width: 12rem;
+      height: 15rem;
+      border-radius: 10px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-start;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 10px;
+      position: absolute;
+    }
+
+    /* Backward overlapping cards */
+    #card6 {
+      background-color: #AEDFF7; 
+      top: 0rem;
+      left: 0rem;
+      z-index: 6;
+    }
+
+    #card5 {
+      background-color: #FFA07A; 
+      top: 3rem;
+      left: 2rem;
+      z-index: 5;
+    }
+
+    #card4 {
+      background-color: #98FB98; 
+      top: 6rem;
+      left: 4rem;
+      z-index: 4;
+    }
+
+    #card3 {
+      background-color: #FFD700; 
+      top: 9rem;
+      left: 6rem;
+      z-index: 3;
+    }
+
+    #card2 {
+      background-color: #FF69B4; 
+      top: 12rem;
+      left: 8rem;
+      z-index: 2;
+    }
+
+    #card1 {
+      background-color: #40E0D0; 
+      top: 14rem;
+      left: 10rem;
+      z-index: 1;
+    }
